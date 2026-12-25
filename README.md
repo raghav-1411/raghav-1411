@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Raghav Chhabra
 
-### 🤖 Aspiring Data Scientist & ML Engineer · 🇮🇳 India
+### 🤖 Data Scientist & AI/ML Engineer · 🇮🇳 India
 
 *Turning raw data into meaningful insights and intelligent systems.*
 
@@ -17,11 +17,45 @@
 
 ## 🚀 About Me
 
-- 🌱 Currently mastering **Data Structures & Algorithms, Data Science, and Machine Learning**
-- 📊 Passionate about **Data Analysis, Predictive Modeling, and AI-driven solutions**
+- 🎓 Final-year **Computer Engineering** student at **Thapar Institute of Engineering and Technology** (CGPA 9.0/10, graduating 2027)
+- 🏦 Former **Data Engineering Intern at Axis Bank**
+- 📊 Specializing in **AI/ML and Software Development (SDE)**, building intelligent, scalable solutions
 - 🤖 Hands-on experience with **ML, NLP, and Computer Vision**
 - 💻 Active competitive programmer on **LeetCode** (1157+ problems solved)
 - ⚡ I love converting raw data into stories, models, and products
+
+---
+
+## 💼 Experience
+
+### 🏦 Data Engineering Intern · Axis Bank, Business Intelligence Unit
+`May 2026 – Jul 2026` · `Mumbai`
+
+- ⚙️ Designed, developed and tested a scalable **PySpark / Spark SQL** data pipeline, validating and reconciling large-scale datasets (**730M** bureau request records, **10B** response records) to compute customer-level financial and credit-risk metrics
+- 🧮 Engineered a customer-level summary layer with custom statistical logic over historical business-month data, eliminating redundant recomputation and improving reliability for reporting cycles
+- ⚡ Debugged and re-architected the job to cache intermediate datasets in Spark session memory, cutting execution time by **90%** (1 hour → 4–5 minutes) through bottleneck analysis and performance testing
+- 🔁 Built and automated internal tooling with a **JSON-driven dynamic configuration framework** to remove hardcoded logic, including automated Excel report generation for stakeholders
+
+**Tech:** `PySpark` `Spark SQL` `JSON` `Excel Automation`
+
+### 🤖 AI/ML Intern · OutriX
+`Jul 2025 – Aug 2025` · `Remote`
+
+- 🖼️ Designed, coded and evaluated a custom **CNN in PyTorch** for 10-class CIFAR-10 image classification, building an end-to-end pipeline from raw data ingestion to model evaluation
+- 🔄 Automated dataset preprocessing and training workflows with optimized data loaders, improving pipeline control, testability and efficiency
+
+**Tech:** `Python` `PyTorch` `CNN`
+
+---
+
+## 🏆 Achievements
+
+- 🥇 **Finalist**, #TECHMCODE by Tech Mahindra (top 82 of 30,000+)
+- 🚀 **Finalist**, Ericsson NextGen Innovate 2026–27 (top 68 of 4,770)
+- 🎯 **AIR 271**, Naukri Campus Young Turks 2026 (Coding, Data Science & AI)
+- 🛒 **National Semi-Finalist**, Flipkart GRID 7.0
+- 🧮 **Top 450** of 20,000+ applicants, AlgoUniversity Technology Fellowship
+- 📈 Selected for the **McKinsey Forward Program**
 
 ---
 
@@ -39,6 +73,11 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+
+### 🗄️ Data Engineering
+
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Spark SQL](https://img.shields.io/badge/Spark_SQL-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 
 ### 📚 ML / Data Science Libraries
 
@@ -104,11 +143,10 @@
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| 📚 **[Book Recommendation System](https://github.com/raghav-1411)** | ML & NLP-based personalized book suggestion engine | Python, Scikit-Learn, NLP |
-| 🧥 **[Cloak of Invisibility](https://github.com/raghav-1411)** | Real-time invisibility effect using background subtraction | Python, OpenCV |
-| 🖼️ **[Image Classifier (CNN)](https://github.com/raghav-1411)** | Deep learning model for multi-class image recognition | PyTorch, CNN |
-| ⚡ **[Energy Consumption Forecasting](https://github.com/raghav-1411)** | Time-series ML model for household energy usage prediction | Python, XGBoost, Pandas |
-| 📉 **[Customer Churn Prediction](https://github.com/raghav-1411)** | Classification model to identify at-risk customers | Scikit-Learn, CatBoost |
+| ⚡ **[Energy Consumption Forecasting](https://github.com/raghav-1411/Energy-Consumption-Forecasting)** · [Demo](https://raghav-energy-forecast.vercel.app) | Time-series forecasting with 80+ engineered features and a stacking ensemble | Python, XGBoost, CatBoost, Random Forest |
+| 📚 **[Book Recommendation System](https://github.com/raghav-1411/Book-Recommendation-system)** | Personalized suggestions on Goodbooks-10k (RMSE 0.84) | TF-IDF, SVD, A* Search |
+| 🧥 **[Cloak of Invisibility](https://github.com/raghav-1411/Cloak-Of-Invisibility)** | Real-time invisibility effect using colour detection and background replacement | Python, OpenCV |
+| 🖼️ **[Image Classifier (CNN)](https://github.com/raghav-1411/Image-Classifier-Using-CNN)** | CNN for CIFAR-10 image classification | PyTorch, CNN |
 
 ---
 
